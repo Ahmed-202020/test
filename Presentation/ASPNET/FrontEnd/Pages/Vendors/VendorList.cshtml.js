@@ -44,6 +44,8 @@
             isSubmitting: false
         });
 
+
+
         const mainGridRef = Vue.ref(null);
         const mainModalRef = Vue.ref(null);
         const manageContactModalRef = Vue.ref(null);
